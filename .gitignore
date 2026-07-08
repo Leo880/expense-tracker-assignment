@@ -1,0 +1,18 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Dependencies
+backend/node_modules
+frontend/node_modules
+
+dist
+
+# Prisma SQLite database (optional)
+# prisma/expense.db
